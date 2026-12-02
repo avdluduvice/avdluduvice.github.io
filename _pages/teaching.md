@@ -24,6 +24,7 @@ Rachel Widra → University of Wisconsin - Madison (PhD, Economics), 2022. *Co-a
 Christopher Dettmer (Oberlin College) → NERA Consulting, 2024.  
 Dylan Jacobs (UMass Amherst) → Cleveland Fed, 2023.  
 Alan Matthew (Ohio State) → US Senate Committee on Banking, Housing, and Urban Affairs, 2023.  
+Christopher J. Walker (Miami University) → Cleveland Fed, 2021.  
 
 **Panel Participation**  
 Perspectives on Careers in Economics, Economic Scholars Program, Cleveland Fed, 2025-26.  
