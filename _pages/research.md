@@ -44,7 +44,7 @@ August 2026 [[current version]](https://avdluduvice.github.io/files/LP_AIKORV_Au
 October 2026 [[current version]](https://avdluduvice.github.io/files/LMS_MinimumWage_Oct26.pdf) [[Cleveland Fed WP]](https://doi.org/10.26509/frbc-wp-202635) [[Old IDB WP]](http://dx.doi.org/10.18235/0012849)  
 *Research grant: IDB - Competition in Latin America and the Caribbean*   
 
-**Optimal Fiscal Reform with Many Taxes**, *(submitted)*      
+**Optimal Fiscal Reform with Many Taxes**,      
 *with [Daniel Carroll](https://dcarrollecon.github.io/) and [Eric Young](https://sites.google.com/view/ericyoung/home)*,    
 May 2026 [[current version]](https://avdluduvice.github.io/files/CLY_ManyTaxes_May26.pdf)  [[Cleveland Fed WP]](https://doi.org/10.26509/frbc-wp-202307r)  [[slides]](https://avdluduvice.github.io/files/CLY_ManyTaxes_Sep25_slides.pdf) 
  
